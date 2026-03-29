@@ -1,0 +1,31 @@
+.title{
+    background-color: #a2d9f7;
+    color: #215783;
+    font-size: 12px;
+    padding: 20px 0;
+    text-align: center;
+}
+.s1{
+    display: block;
+}
+
+@media (min-width: 568px) {
+    .title{
+    font-size: 20px;
+    padding: 34px 0;
+
+}
+}
+
+@media (min-width: 1024px) {
+    .title{
+    font-size: 36px;
+    padding: 40px 0;
+}
+.s1{
+    display: inline;
+}
+.s2{
+    display: block;
+}
+}

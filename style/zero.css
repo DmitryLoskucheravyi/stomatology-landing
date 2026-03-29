@@ -1,0 +1,41 @@
+.zero{
+width: 100%;
+        background-color: #ff99cc;
+}
+.zero img{
+width: 100%;
+object-fit: cover;
+}
+
+.zero_wrapper{
+    line-height: 170%;
+    padding: 10px 0;
+    font-size: 30px;
+    text-align: center;
+    color: #215783;
+
+}
+
+
+
+@media (min-width: 568px){
+     
+.zero_wrapper{
+    line-height: 165%;
+    padding: 15px 0;
+    font-size: 40px;
+
+}
+}
+
+
+@media (min-width: 1034px){
+
+.zero_wrapper{
+    line-height: 160%;
+    padding: 20px 0;
+    font-size: 60px;
+
+}
+}
+

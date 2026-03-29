@@ -1,0 +1,147 @@
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 3px 7px rgb(117, 117, 117);
+    padding: 10px 15px;
+    background-color: rgb(247, 247, 247);
+    position: relative;
+    
+}
+
+header img{
+    width: 90px;
+    height: auto;
+}
+
+.header_nav{
+    display: inline-block;
+    display: flex;
+    align-items: center;
+
+}
+
+.burger{
+    margin-left: 20px;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+
+}
+
+.dropdown{
+position: absolute;
+top: 80%;
+right: 2%;
+display: none;
+width: fit-content;
+font-size: 16px;
+font-weight: 700;
+background-color: rgba(255, 255, 255, 0.76);
+border: 1px solid rgb(233, 233, 233);
+overflow: hidden;
+border-radius: 6px;
+padding: 15px;
+z-index: 9999;
+box-shadow: 0 0 10px rgb(121, 121, 121);
+}
+
+header ul li a{
+    display: block;
+    padding: 10px;
+    color: #3f3f3f;
+    font-size: 18px;
+}
+
+header ul li a:hover{
+    background-color: #c2c2c2;
+}
+
+
+
+header button{
+    margin-left: 10px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff99cc;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 9px;
+    color: #4d4d4d;
+    width: fit-content;
+    min-width: 130px; ;
+}
+
+.dropdown.open {
+    display: block;
+}
+
+
+@media (min-width: 568px){
+    header{
+    padding: 10px 15px;
+}
+header img{
+    width: 110px;
+}
+
+.burger{
+    display: none;
+}
+.dropdown{
+    position: static;
+display: flex;
+font-size: 16px;
+font-weight: 700;
+border:none;
+margin-right: 5%;
+overflow: visible;
+background: none;
+box-shadow: none;
+
+}
+header button{
+    
+    padding: 6px 10px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 13px;
+}
+header ul li a{
+    display: block;
+    padding: 5px;
+    color: #4d4d4d;
+    font-weight: 600;
+    font-size: 18px;
+}
+}
+
+@media (min-width: 1034px){
+    header{
+    padding: 15px 25px;
+}
+header img{
+    width: 140px;
+    height: auto;
+    margin-right: 300px;
+
+}
+
+
+.dropdown{
+  gap: 40px;
+}
+header button{
+    min-width: 180px; ;
+    padding: 10px 12px;
+    font-size: 20px;
+}
+header ul li a{
+    padding: 7px;
+    font-size: 26px;
+}
+}
+
+

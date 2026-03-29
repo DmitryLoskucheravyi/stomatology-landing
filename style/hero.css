@@ -1,0 +1,41 @@
+
+.hero{
+position: relative;
+    background-color: #a2d9f7;
+
+
+}
+video{
+    width: 100%;
+height: 300px;
+object-fit: cover;
+}
+
+.hero h2{
+position: absolute;
+top: 10%;
+left: 10%;
+color: #ff99cc;
+line-height: 140%;
+}
+
+@media (min-width: 568px){
+    video{
+height: 500px;
+}
+
+.hero h2{
+font-size: 48px;
+}
+}
+@media (min-width: 1394px){
+    video{
+height: 800px;
+}
+
+.hero h2{
+font-size: 100px;
+}
+}
+
+/* 320, 568, 1024 */

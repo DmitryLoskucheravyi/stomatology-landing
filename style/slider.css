@@ -1,0 +1,163 @@
+.sec_slider{
+    padding: 40px 5px 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url('/assets/webp/background3.jpeg') center/cover no-repeat;
+}   
+
+/* Galerie begrenzen */
+.gallery {
+  max-width: 1000px;
+  width: 100%;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Hauptbild-Bereich */
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+#main-img {
+  width: 100%;
+  max-height: 800px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Buttons */
+#prev,
+#next {
+ margin: 20px  0 10px;
+  padding: 8px 12px;
+  font-size: 20px;
+  cursor: pointer;
+  background: #dddddd8a;
+  border: none;     
+  border-radius: 5px;
+  
+}
+.nav {
+    position: absolute;
+  bottom: 0;
+  right: 2%;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+#prev:hover,
+#next:hover {
+  background: #bbb;
+}
+
+/* --- Progress Bar --- */
+#progress-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 99%;
+  gap: 5px;
+  margin: 30px auto 10px;
+  /* sitzt über den Thumbs */
+}
+
+.bar-item {
+  flex: 1;
+  width: 20px;
+  height: 200px;
+  background-color: rgb(90, 96, 107);
+  height: 5px;
+  background: #ccc;
+  border-radius: 3px;
+  transition: background 0.3s;
+}
+
+.bar-item.active {
+  background: #215783;
+}
+
+/* --- Thumbnails --- */
+.thumbs {
+    margin: 0 auto;
+    width: 99%;
+  display: flex;
+  justify-content:space-between     ;
+  margin-top: 8px; /* Abstand unter Progressbar */
+}
+
+.thumb {
+  width: 180px;
+  height: 120px;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 5px;
+  opacity: 0.6;
+  transition: opacity 0.2s, transform 0.2s;
+  display: none;
+}
+
+.thumb:hover {
+  opacity: 0.9;
+  transform: scale(1.04);
+}
+
+.thumb.active {
+  opacity: 0.8;
+  border: 2px solid rgb(82, 81, 81);
+}
+
+@media (min-width: 568px) {
+  .sec_slider{
+    padding: 40px 5px 170px;
+}   
+
+    #prev,
+    #next {
+    font-size: 30px;
+    border-radius: 8px;
+    
+    }
+}
+
+
+@media (min-width: 1020px) {
+
+  .sec_slider{
+    padding: 40px 5px 200px;
+}   
+
+  .thumbs{
+    margin: 30px auto;
+  }
+
+    .thumb{
+        display: flex;
+    }
+
+      .nav {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 5px;
+}
+
+    #prev,
+    #next {
+  padding: 25px 12px;
+    margin: 20px  5px 10px;
+    font-size: 40px;
+    border-radius: 8px; 
+    
+    }
+  
+}
+
+

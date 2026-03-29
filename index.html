@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <script src="script.js" defer></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="slider.js" defer></script>
+
+
+    <title>dawdawdwadwad</title>
+</head>
+<body>
+    <header>
+        <img src="assets/logo/logo_header.png" alt="logo" >
+        
+        <nav class="nav_header">
+            <ul class="dropdown" data-ul>
+                <li><a href="#praxis">Praxis</a></li>
+                <li><a href="#lei">Leistungen</a></li>
+                <li><a href="#footer">Kontakt </a></li>
+            </ul>
+
+        </nav>
+            <button>  <a href="#form">termin anfragen</a></button>
+
+            <img src="assets/webp/burder.png" alt="burger" class="burger" data-img>
+
+    </header>
+    <main>
+        <section class="hero">
+            <video src="assets/vid/video_bg.mp4" autoplay loop muted></video>
+            <h2>Ein strahlendes <br> Lächeln <br> beginnt <br> hier</h2>
+        </section>
+        <section class="title" id="praxis">
+            <h3>Warum unsere Zahnklinik <span class="s1">die beste Wahl  <span class="s2">für Sie ist</span></span></h3>
+        </section>
+
+        <section class="about"  >
+            <p>In unserer Praxis werden Sie von einer erfahrenen Zahnärztin betreut, die Sie von der ersten Beratung bis zum Abschluss der Behandlung persönlich begleitet. Das bedeutet individuelle Aufmerksamkeit, Vertrauen und Verantwortung für jedes Ergebnis.
+Unsere Zahnärztin arbeitet mit modernen Materialien, folgt internationalen Behandlungsstandards und sorgt dafür, dass sich jeder Patient wohl und sicher fühlt.
+</p>
+            <p>Bei uns gibt es keine „Massenabfertigung“ – jeder Patient erhält ausreichend Zeit, und jede Behandlung findet in einer ruhigen und freundlichen Atmosphäre statt.</p>
+            <button class="about_btn">Telefon: 066 222 22 22</button>
+        </section>
+        <section class="card_container" id="lei">
+            <div class="card_wrapper card-1">
+                <img src="assets/webp/image3.jpeg" alt="">
+                <h4>Therapeutische Zahnmedizin</h4>
+                <p>Kariesbehandlung <br><br>
+                    Zahnrestauration <br><br>
+                    Behandlung der Zahnwurzelentzündungb <br><br>
+                    Behandlung der Entzündung des Zahnhalteapparats (Parodontitis) <br><br>
+                    Füllunge <br><br>
+                    Allgemeine Zahnbehandlungen
+                </p>
+            </div>
+            <div class="card_wrapper">
+                <img src="assets/webp/image4.jpeg" alt="">
+                <h4>Kinderzahnmedizin</h4>
+                <p>
+                    Kariesbehandlung bei Kindern <br><br>
+                    Behandlung der Pulpitis eines Milchzahns <br><br>
+                    Behandlung der Parodontitis eines Milchzahns
+                </p>
+            </div>
+            <div class="card_wrapper">
+                <img src="assets/webp/image5.jpeg" alt="">
+                <h4>Mundhygiene & Ästhetische Zahnmedizin</h4>
+                <p>
+                    Professionelle Zahnreinigung <br><br>
+                    Ästhetische Korrektur des Lächelns <br><br>
+                    Zahnaufhellung – ein sicheres System für Ihr strahlend weißes Lächeln
+                </p>
+            </div>
+            
+        </section>
+
+        
+
+        <section class="sec_slider">
+           
+    <div class="gallery">
+
+      <!-- MAIN IMAGE -->
+      <div class="main">
+        <img id="main-img" src="assets/webp/image6.jpeg" alt="" />
+
+        <div class="nav">
+        <button id="prev">&#8592;</button>
+        <button id="next">&#8594;</button>
+      </div>
+      </div>
+
+      <div id="progress-bar"></div>
+
+      <!-- NAV BUTTONS -->
+      
+
+      <!-- PROGRESS BAR -->
+
+      <!-- THUMBNAILS -->
+      <div class="thumbs">
+        <img class="thumb active" src="assets/webp/image6.jpeg" data-big="assets/webp/image6.jpeg" alt="" />
+
+        <img class="thumb" src="assets/webp/image7.jpeg" data-big="assets/webp/image7.jpeg" alt=""  />
+
+        <img class="thumb" src="assets/webp/image8.jpeg" data-big="assets/webp/image8.jpeg" alt="" />
+
+        <img class="thumb" src="assets/webp/image9.jpeg" data-big="assets/webp/image9.jpeg" alt="" />
+
+        <img class="thumb" src="assets/webp/image10.jpeg" data-big="assets/webp/image10.jpeg" alt="" />
+      </div>
+    </div>
+
+        </section>
+            <div class="white-blue_line"></div>
+
+
+        <section class="form" id="form">
+             <div class="form_container">
+      <h2>Nutzen Sie unser Kontaktformular!</h2>
+
+      <form lang="de">
+  <div class="field">
+    <input type="text" id="firstname" name="firstname" required />
+    <label for="firstname">Vorname *</label>
+    <span class="hint"></span>
+  </div>
+
+  <div class="field">
+    <input type="text" id="lastname" name="lastname" required />
+    <label for="lastname">Nachname *</label>
+    <span class="hint"></span>
+  </div>
+
+  
+
+  <div class="field">
+    <input type="tel" id="tel" name="tel" required pattern="\+?[0-9\s-]{6,}" />
+    <label for="tel">Telefon *</label>
+    <span class="hint"></span>
+  </div>
+
+  <div class="field">
+    <input
+      type="email"
+      id="email"
+      name="email"
+      required
+      pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+    />
+    <label for="email">E-Mail *</label>
+    <span class="hint"></span>
+  </div>
+
+  <div class="field">
+    <textarea id="comment" name="comment" required cols="10" rows="4"></textarea>
+    <label for="comment">Ihre Nachricht an uns *</label>
+    <span class="hint"></span>
+  </div>
+
+  <div class="btn_wrapper">
+    <button type="submit">ABSCHICKEN</button>
+  </div>
+</form>
+    </div>
+        </section>
+
+        <section class="zero">
+          <img src="assets/webp/zero.jpeg" alt="">
+          <div class="zero_wrapper">
+          <h6>Professionelle Zahnpflege <br> Prophylaxe & Therapiа</h6>
+
+          </div>
+        </section>
+        
+    </main>
+    <footer id="footer">
+
+      <div class="fot_wrap_1">
+         <p>
+          <span class="header_span">SPRECHZEITEN:</span> <br> <br>
+           <span class="ivere_span">Mo:</span>   <span class="under_span">08:00 - 13:00 &14:00 - 18:00</span> <br>
+           <span class="ivere_span">Di:</span>   <span class="under_span">08:00 - 13:00 &14:00 - 18:00</span> <br>
+            <span class="ivere_span">Mi:</span>  <span class="under_span">08:00 - 13:00 &14:00 - 18:00</span> <br>
+            <span class="ivere_span">Do:</span>  <span class="under_span">08:00 - 13:00 &14:00 - 18:00</span> <br>
+            <span class="ivere_span">Fr:</span>  <span class="under_span">08:00 - 13:00 &14:00 - 18:00</span> <br>
+         </p>
+      </div>
+      <div class="fot_wrap_2">
+        <p>
+        <span class="header_span">KONTAKT:</span> <br> <br>
+
+           ZAHNFEE <br> 
+  ZAHNPRAXIS IN DER UA <br>
+  Dr. Maryna Maryna <br>
+  Doctorstrase 122,Kyiv <br> <br>
+  Telefon: 066 222 22 22 <br>
+  E-Mail: marynazahnfee@gmail.com <br>
+        </p>
+        <img src="assets/webp/logo zahn.png" alt="">
+      </div>
+    </footer>
+    
+</body>
+</html>

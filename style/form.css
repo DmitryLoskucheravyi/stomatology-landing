@@ -1,0 +1,147 @@
+.form{
+        background: url('/assets/webp/background1.jpeg') center/cover no-repeat;
+    padding: 100px 10px 120px;
+}
+
+      .form_container {
+        width: 300px;
+        padding: 50px 10px 20px;
+        margin: 0 auto;
+        border-radius: 10px;
+        background-color: white;
+        color: #215783;
+        font-family: Arial, Helvetica, sans-serif;
+        box-shadow: 0 5px 20px rgb(71, 71, 71);
+      }
+
+      form {
+        padding: 20px 0 0;
+      }
+
+    .form_container h2,
+      .form_container p {
+        text-align: center;
+      }
+
+      .form_container h2 {
+        font-weight: normal;
+        margin: 0 0 20px;
+      }
+
+     
+
+      input,
+      textarea {
+        margin: 15px 0;
+        padding: 10px;
+        outline: none;
+        border: 2px solid rgb(230, 230, 230);
+        background-color: #ffffff;
+        border-radius: 5px;
+        color: #2e2e2e;
+        font-size: 16px;
+      }
+
+      .field {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+        position: relative;
+      }
+
+      form label {
+        position: absolute;
+        top: -10px;
+        left: 5px;
+        font-size: 18px;
+      }
+
+      .btn_wrapper {
+        padding: 10px 0;
+        display: flex;
+        justify-content: start;
+        transition: 0.3s ease;
+      }
+
+      .btn_wrapper button {
+        border: none;
+        text-align: center;
+        width: auto;
+        padding: 7px 13px;
+        border-radius: 18px;
+        background-color: #ff99cc;
+        color: rgb(105, 105, 105);
+        font-size: 14px;
+        transition: 0.3s ease;
+        /* додаємо плавність */
+      }
+
+      .btn_wrapper button:hover {
+        background-color: #fa77b8;
+        /* плавна зміна кольору */
+        transform: scale(1.03);
+        /* легке збільшення */
+      }
+
+      #email:valid::after{
+        content: "\2713";
+        color: green;
+        position: absolute;
+        right: 20px;
+        top: 17px;
+        font-size: 20px;
+      }
+      #email:invalid::after{
+         content: "\2715";
+        color: rgb(177, 2, 2);
+        position: absolute;
+        right: 20px;
+        top: 17px;
+        font-size: 20px;
+      }
+
+      
+
+      input:not(#comment):valid + label + .hint::after {
+        content: "\2713";
+        color: green;
+        position: absolute;
+        right: 20px;
+        top: 17px;
+        font-size: 20px;
+      }
+
+      input:not(#comment):invalid + label + .hint::after {
+        content: "\2715";
+        color: rgb(177, 2, 2);
+        position: absolute;
+        right: 20px;
+        top: 17px;
+        font-size: 20px;
+      }
+
+
+
+
+
+
+
+@media (min-width: 568px){
+      .form_container {
+        width: 500px;
+        padding: 50px 30px ;
+      }
+  
+}
+
+
+@media (min-width: 1034px){
+  .form{
+    padding: 190px 10px 280px ;
+}
+   .form_container {
+        width: 600px;
+        padding: 70px 60px ;
+      }
+}
